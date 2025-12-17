@@ -204,5 +204,9 @@
     .bestsellers__img img {
         height: 600px;
     }
+    .header__list {
+        gap: 15px;
+        flex-direction: column;
+    }
 
 }
